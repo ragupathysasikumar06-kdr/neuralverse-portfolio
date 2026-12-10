@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 64 64">
+
+  <rect width="64" height="64"
+        rx="14" fill="#050816"/>
+
+  <rect x="17" y="17" width="30" height="30"
+        rx="5" fill="none"
+        stroke="#00d9ff" stroke-width="2"/>
+
+  <path d="M24 10v7 M32 10v7 M40 10v7
+           M24 47v7 M32 47v7 M40 47v7
+           M10 24h7 M10 32h7 M10 40h7
+           M47 24h7 M47 32h7 M47 40h7"
+        stroke="#00d9ff" stroke-width="2"/>
+
+  <text x="32" y="39"
+        font-size="20"
+        font-family="Arial"
+        font-weight="bold"
+        text-anchor="middle"
+        fill="#915eff">N</text>
+</svg>

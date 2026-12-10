@@ -1,0 +1,50 @@
+/* NEURALVERSE Phase 9 — scoped styles */
+.nv-contact { padding: 110px 24px; color: #f1f5f9; scroll-margin-top: 80px; background: radial-gradient(ellipse at 10% 20%, #00d9ff0c, transparent 55%), radial-gradient(ellipse at 90% 80%, #915eff12, transparent 55%); }
+.nv-contact *, .nv-footer *, .nv-back-top { box-sizing: border-box; }
+.nv-contact-inner { max-width: 1200px; margin: auto; }
+.nv-contact-heading { margin-bottom: 42px; }
+.nv-contact-kicker { color: #00d9ff; letter-spacing: 3px; font-size: 12px; font-weight: 600; }
+.nv-contact-heading h2 { font-size: clamp(34px,5vw,64px); line-height: 1.15; margin: 18px 0; letter-spacing: -1.5px; }
+.nv-contact-heading h2 span { background: linear-gradient(110deg,#00d9ff,#915eff); background-clip: text; -webkit-background-clip: text; color: transparent; }
+.nv-contact-heading > p:not(.nv-contact-kicker), .nv-contact-card p { color: #a0aec0; line-height: 1.7; }
+.nv-contact-status { display: flex; align-items: center; gap: 10px; color: #4ade80; font-size: 13px; margin-top: 20px; }
+.nv-contact-status span { width: 9px; height: 9px; border-radius: 50%; background: #22c55e; box-shadow: 0 0 12px #22c55e; animation: nv-pulse 2s infinite; }
+@keyframes nv-pulse { 50% { opacity: .45; } }
+.nv-contact-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 24px; align-items: stretch; }
+.nv-contact-card { min-width: 0; padding: 30px; border: 1px solid #94a3b829; border-radius: 22px; background: linear-gradient(145deg,#111a30,#090e20); box-shadow: 0 15px 45px #0003; transition: border-color .25s; }
+.nv-contact-card:hover { border-color: #00d9ff55; }
+.nv-contact-card h3 { font-size: 23px; margin: 0 0 24px; color: #f8fafc; }
+.nv-contact-row { display: flex; align-items: center; gap: 14px; padding: 16px 0; border-bottom: 1px solid #94a3b81a; color: #e2e8f0; text-decoration: none; }
+.nv-contact-row > svg { flex-shrink: 0; color: #00d9ff; width: 23px; }
+.nv-contact-row > div { flex: 1; min-width: 0; display: grid; gap: 5px; }
+.nv-contact-row strong { font-size: 14px; }
+.nv-contact-row span, .nv-contact-row div a { color: #a0aec0; font-size: 13px; overflow-wrap: anywhere; text-decoration: none; }
+.nv-contact-row a:hover, a.nv-contact-row:hover strong { color: #00d9ff; }
+.nv-contact-icon { background: #00d9ff12; color: #00d9ff; border: 1px solid #00d9ff33; border-radius: 8px; padding: 8px; cursor: pointer; display: grid; place-items: center; }
+.nv-contact-icon svg { width: 18px; height: 18px; }
+.nv-resume { margin-top: 24px; padding: 22px; border: 1px solid #915eff40; border-radius: 14px; background: #915eff0b; }
+.nv-resume > svg { color: #915eff; }
+.nv-resume h3 { margin: 12px 0 4px; font-size: 19px; }
+.nv-resume p { font-size: 13px; margin: 0 0 18px; }
+.nv-resume-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.nv-contact-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 13px 18px; border-radius: 10px; border: 1px solid #00d9ff; color: #00d9ff; background: #00d9ff12; font: inherit; font-size: 14px; font-weight: 600; text-decoration: none; cursor: pointer; }
+.nv-contact-btn:disabled { opacity: .55; cursor: not-allowed; }
+.nv-contact-form { display: flex; flex-direction: column; gap: 10px; }
+.nv-contact-form h3 { margin-bottom: 12px; }
+.nv-contact-form label { color: #cbd5e1; font-size: 13px; margin-top: 5px; }
+.nv-contact-form input, .nv-contact-form textarea { width: 100%; min-width: 0; background: #080d20; border: 1px solid #26334a; border-radius: 9px; color: #f8fafc; padding: 13px; font: inherit; font-size: 14px; }
+.nv-contact-form textarea { resize: vertical; min-height: 120px; }
+.nv-contact-form input::placeholder, .nv-contact-form textarea::placeholder { color: #8491a5; }
+.nv-send { margin-top: 12px; background: linear-gradient(110deg,#00d9ff,#915eff); color: #050816; border: 0; }
+.nv-contact-btn:not(:disabled):hover { filter: brightness(1.15); }
+.nv-contact-card small, .nv-notice { color: #a0aec0; font-size: 12px; line-height: 1.6; }
+.nv-contact :is(button,a,input,textarea):focus-visible, .nv-footer a:focus-visible, .nv-back-top:focus-visible { outline: 2px solid #00d9ff; outline-offset: 3px; }
+.nv-footer { text-align: center; padding: 45px 20px; background: #080d1d; border-top: 1px solid #26334a; color: #94a3b8; }
+.nv-footer-logo { display: inline-flex; align-items: center; gap: 10px; color: #00d9ff; font-weight: 800; font-size: 24px; letter-spacing: 2px; text-decoration: none; }
+.nv-footer p { font-size: 13px; line-height: 1.6; margin: 15px 0; }
+.nv-footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin: 22px 0; }
+.nv-footer-links a { color: #a0aec0; font-size: 13px; text-decoration: none; }
+.nv-footer-links a:hover { color: #00d9ff; }
+.nv-back-top { position: fixed; right: 22px; bottom: 22px; z-index: 50; width: 44px; height: 44px; display: grid; place-items: center; background: #00d9ff; color: #050816; border: 0; border-radius: 12px; cursor: pointer; box-shadow: 0 0 22px #00d9ff40; }
+@media(max-width: 768px) { .nv-contact { padding: 75px 18px; } .nv-contact-grid { grid-template-columns: 1fr; } .nv-contact-card { padding: 22px; } .nv-back-top { right: 14px; bottom: 14px; } }
+@media(prefers-reduced-motion: reduce) { .nv-contact *, .nv-footer * { animation: none !important; transition: none !important; } }
