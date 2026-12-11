@@ -262,12 +262,14 @@ function About() {
           </div>
 
           <a
-            href="#contact"
-            className="primary-button resume-button"
-          >
-            <Download size={19} />
-            Resume coming soon
-          </a>
+  href="/resume.pdf"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="primary-button resume-button"
+>
+  <Download size={19} />
+  View Resume
+</a>
 
         </motion.div>
 
@@ -848,14 +850,14 @@ function App() {
 
           <div className="social-links">
 
-            <a
-              href="#contact"
-              target="_blank"
-              rel="noreferrer"
-              aria-label="GitHub profile coming soon"
-            >
-              <Code2 />
-            </a>
+           <a
+  href="https://github.com/ragupathysasikumar06-kdr"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="GitHub profile"
+>
+  <Code2 />
+</a>
 
             <a
               href="https://www.linkedin.com/in/ragupathy-s-39b7b5341"

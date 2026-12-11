@@ -7,7 +7,7 @@ import './Contact.css'
 const EMAIL = 'ragupathysasikumar06@gmail.com'
 const LINKEDIN = 'https://www.linkedin.com/in/ragupathy-s-39b7b5341'
 const GITHUB = 'https://github.com/ragupathysasikumar06-kdr'
-const RESUME_READY = false // Set true after adding public/resume.pdf.
+const RESUME_READY = true;
 const RESUME_URL = `${import.meta.env.BASE_URL}resume.pdf`
 
 export default function Contact() {

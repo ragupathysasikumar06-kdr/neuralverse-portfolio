@@ -302,7 +302,7 @@ const certificates = [
     date: '',
     color: '#22c55e',
     icon: Wifi,
-    file: 'c:\Users\RAGUPATHY\OneDrive\Documents\certificate\Introduction to Internet of Things.pdf',
+    file: 'nptel-iot.pdf',
 
     description:
       'Course covering Internet of Things concepts and applications.'
@@ -316,7 +316,7 @@ const certificates = [
     date: 'April – June 2026',
     color: '#00d9ff',
     icon: Cpu,
-    file: 'c:\Users\RAGUPATHY\Downloads\Internship Certificate_CERT-C432F828 (1).pdf',
+    file: 'topgrade-vlsi.pdf',
 
     description:
       'Training in VLSI design and RTL development fundamentals.'
@@ -330,7 +330,7 @@ const certificates = [
     date: '',
     color: '#22c55e',
     icon: CircuitBoard,
-    file: 'c:\Users\RAGUPATHY\OneDrive\Documents\certificate\PCB course.pdf',
+    file: 'pcb-design.pdf',
 
     description:
       'Foundational learning in printed circuit board design.'
@@ -358,7 +358,7 @@ const certificates = [
     date: '',
     color: '#915eff',
     icon: Code,
-    file: 'c:\Users\RAGUPATHY\OneDrive\Documents\certificate\Ragupathy_C Programming.pdf',
+    file: 'c-programming.pdf',
 
     description:
       'Learning in C programming and software development fundamentals.'
@@ -372,7 +372,7 @@ const certificates = [
     date: '',
     color: '#f59e0b',
     icon: BarChart3,
-    file: '',
+    file: 'matlab.pdf',
 
     description:
       'Foundational learning in MATLAB programming and numerical computing.'
@@ -386,7 +386,7 @@ const certificates = [
     date: '',
     color: '#ec4899',
     icon: Brain,
-    file: '',
+    file: 'prompt-engineering.pdf',
 
     description:
       'Learning in prompt design and interaction with generative AI systems.'
@@ -397,10 +397,24 @@ const certificates = [
     title: 'VLSI for Beginners',
     organization: 'NIELIT',
     category: 'VLSI',
-    date: 'February – March 2026',
+    date: 'February 2026',
     color: '#00d9ff',
     icon: Cpu,
-    file: 'c:\Users\RAGUPATHY\Downloads\vlsi-431_signed.pdf',
+    file: 'nielit-vlsi-feb.pdf',
+
+    description:
+      'Foundational training in Very Large Scale Integration technology.'
+  },
+
+  {
+    id: 10,
+    title: 'VLSI for Beginners',
+    organization: 'NIELIT',
+    category: 'VLSI',
+    date: 'March 2026',
+    color: '#00d9ff',
+    icon: Cpu,
+    file: 'nielit-vlsi-mar.pdf',
 
     description:
       'Foundational training in Very Large Scale Integration technology.'
@@ -733,7 +747,7 @@ function CertificateCard({
               <span>NEURALVERSE</span>
 
               <small>
-                PROFESSIONAL CREDENTIAL
+                {certificate.file ? 'PROFESSIONAL CREDENTIAL' : 'CERTIFICATE AWAITED'}
               </small>
 
             </div>
@@ -773,12 +787,13 @@ function CertificateCard({
           <button
             type="button"
             className="exp-cert-button"
+            disabled={!certificate.file}
             onClick={() => onOpen(certificate)}
           >
 
             <Eye size={17} />
 
-            View Certificate
+            {certificate.file ? 'View Certificate' : 'Certificate Awaited'}
 
             <ArrowUpRight size={16} />
 
@@ -1244,13 +1259,13 @@ export default function Experience() {
 
               <strong>
 
-                {String(certificates.length)
+                {String(certificates.filter(certificate => certificate.file).length)
                   .padStart(2, '0')}
 
               </strong>
 
               <span>
-                Certifications
+                Certificates Available
               </span>
 
             </div>
@@ -1386,7 +1401,7 @@ export default function Experience() {
 
               Showing {filteredCertificates.length}
               {' '}of{' '}
-              {certificates.length} credentials
+              {certificates.length} credentials · {certificates.filter(c => !c.file).length} awaited
 
             </p>
 

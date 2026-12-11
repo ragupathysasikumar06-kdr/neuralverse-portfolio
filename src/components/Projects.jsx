@@ -45,12 +45,23 @@ const asset = (name) =>
 const projects = [
   {
     id: 1,
-    title: 'INT8 Neural Network Accelerator',
+    title: 'INT8 Neural Network Accelerator for Digit Recognition',
     category: 'VLSI',
     categories: ['VLSI', 'AI / ML'],
     featured: true,
     status: 'Simulation Verified',
     image: 'int8.jpg',
+    screenshots: [
+      ['int8-implementation.webp', 'Implementation summary: +3.522 ns setup slack; estimated 99 mW (low confidence); DRC warnings remain'],
+      ['int8-sequential.webp', 'Sequential inference: 25,577 cycles and zero errors in 1,000 score checks'],
+      ['int8-parallel.webp', 'Parallel inference: 6,666 cycles per image'],
+      ['int8-mac.webp', 'Multiply-accumulate unit test'],
+      ['int8-relu.webp', 'ReLU activation test'],
+      ['int8-rom.webp', 'ROM memory read test'],
+      ['int8-layer1.webp', 'Hidden layer verification'],
+      ['int8-device.webp', 'Vivado FPGA device view']
+    ],
+    metrics: [['3.84×', 'Cycle-count speedup'], ['6,666', 'Parallel cycles'], ['0 / 1,000', 'Score errors']],
     description:
       'Hardware-oriented neural network accelerator for handwritten digit recognition using 8-bit integer arithmetic.',
     objective:
@@ -74,17 +85,33 @@ const projects = [
       '100 test predictions with zero mismatches in the reported RTL test',
       '100 MHz timing target achieved in the reported design',
       'Reduced latency from 25,577 to 6,666 clock cycles in the parallel version',
-      'Approximately 3.8x cycle-count speedup'
+      'Approximately 3.84x cycle-count speedup (73.94% fewer cycles)',
+      'Implementation report: +3.522 ns setup slack, 858 LUTs and 523 flip-flops',
+      'Estimated on-chip power: 99 mW (low confidence); 2 critical warnings and 1 warning remain'
     ],
-    github: 'https://github.com/ragupathysasikumar06-kdr'
+    github: 'https://github.com/ragupathysasikumar06-kdr/int8-nn-accelerator-verilog'
   },
   {
     id: 2,
-    title: 'Emergency Communicator Without Internet',
+    title: 'LoRa-Based Emergency Communication System Without Internet',
     category: 'Embedded',
     featured: true,
     status: 'Prototype Testing',
     image: 'emergency.jpg',
+
+screenshots: [
+  ['emergency-tx.webp', 'Node 01 - GPS and transmitter simulation'],
+  ['emergency-rx.webp', 'Node 02 - Rescue receiver simulation'],
+  ['emergency-sos.webp', 'SOS push button activation'],
+  ['emergency-oled.webp', 'OLED GPS and communication status'],
+  ['emergency-serial.webp', 'Single-board SOS transmission and reception test']
+],
+
+metrics: [
+  ['2', 'Logical Nodes'],
+  ['LoRa', 'Communication'],
+  ['GPS', 'Location Data']
+],
     description:
       'Offline emergency communication system using LoRa and GPS for SOS messaging.',
     objective:
@@ -110,15 +137,45 @@ const projects = [
       'GPS NMEA data received and processed',
       'End-to-end field range requires validation'
     ],
-    github: ''
+    github: 'https://github.com/ragupathysasikumar06-kdr/Emergency-Communicator-Without-Internet'
   },
   {
     id: 3,
-    title: 'AMC-Backed Flexible Dual-Band WBAN Antenna',
+    title: 'AI-Assisted AMC-Backed Flexible Dual-Band WBAN Antenna',
     category: 'Antenna',
     featured: true,
     status: 'Final Year Project',
     image: 'amc-antenna.jpg',
+    screenshots: [
+  ['amc-stages.webp', 'Different antenna design stages'],
+  ['amc-dimensions.webp', 'Antenna geometry and dimensions'],
+  ['amc-stage-s11.webp', 'S11 comparison of antenna stages'],
+  ['amc-baseline-efficiency.webp', 'Radiation efficiency without AMC'],
+  ['amc-baseline-gain.webp', 'Baseline antenna gain'],
+  ['amc-baseline-directivity.webp', 'Baseline antenna directivity'],
+  ['amc-baseline-pattern.webp', 'Baseline radiation patterns'],
+  ['amc-baseline-current.webp', 'Baseline surface current distribution'],
+  ['amc-unit-cell.webp', 'AMC unit cell design'],
+  ['amc-reflection-phase.webp', 'AMC reflection phase analysis'],
+  ['amc-structure.webp', 'AMC-backed antenna structure'],
+  ['amc-s11.webp', 'AMC-backed antenna S11 results'],
+  ['amc-efficiency.webp', 'Improved radiation efficiency with AMC'],
+  ['amc-vswr.webp', 'Voltage standing wave ratio'],
+  ['amc-gain.webp', 'Gain at 2.4 GHz and 5.8 GHz'],
+  ['amc-directivity.webp', 'Dual-band directivity analysis'],
+  ['amc-pattern.webp', 'Dual-band radiation patterns'],
+  ['amc-current.webp', 'AMC surface current distribution'],
+  ['amc-tissue.webp', 'Human tissue simulation model'],
+  ['amc-sar.webp', 'Specific absorption rate simulation'],
+  ['amc-bending.webp', 'Antenna bending configurations'],
+  ['amc-bending-s11.webp', 'S11 comparison under bending']
+],
+
+metrics: [
+  ['2.4 / 5.8', 'GHz Bands'],
+  ['88.51%', '2.4 GHz Efficiency'],
+  ['92.94%', '5.8 GHz Efficiency']
+],
     description:
       'AI-assisted multi-objective optimization of an AMC-backed flexible dual-band antenna for wearable communication.',
     objective:
@@ -147,11 +204,34 @@ const projects = [
   },
   {
     id: 4,
-    title: 'DSEC Transport App',
+    title: 'DSEC Transport – College Bus Management Application',
     category: 'UI/UX',
     featured: true,
     status: 'UI Designed',
     image: 'dsec-transport.jpg',
+    screenshots: [
+  ['dsec-splash.webp', 'Application splash screen'],
+  ['dsec-login.webp', 'Staff login interface'],
+  ['dsec-staff-home.webp', 'Staff home dashboard'],
+  ['dsec-attendance.webp', 'Student attendance interface'],
+  ['dsec-tracking.webp', 'Live bus tracking UI design'],
+  ['dsec-admin-dashboard.webp', 'Transport admin dashboard'],
+  ['dsec-student-management.webp', 'Student management interface'],
+  ['dsec-add-student.webp', 'New student registration'],
+  ['dsec-bus-management.webp', 'Bus management dashboard'],
+  ['dsec-add-bus.webp', 'Add and edit bus interface'],
+  ['dsec-route-management.webp', 'Route management interface'],
+  ['dsec-staff-management.webp', 'Staff management interface'],
+  ['dsec-reports.webp', 'Attendance reports and analytics'],
+  ['dsec-offline-sync.webp', 'Offline attendance sync design'],
+  ['dsec-settings.webp', 'Admin settings and profile']
+],
+
+metrics: [
+  ['15', 'UI Screens'],
+  ['5', 'Mobile Screens'],
+  ['10', 'Admin Screens']
+],
     description:
       'Digital college transport management application for students and administrators.',
     objective:
@@ -179,10 +259,22 @@ const projects = [
   },
   {
     id: 5,
-    title: 'Smart Energy Management System',
+    title: 'IoT-Based Smart Energy Management System',
     category: 'Embedded',
     status: 'Prototype',
     image: 'energy.jpg',
+    screenshots: [
+  ['energy-prototype.webp', 'Complete hardware prototype'],
+  ['energy-green.webp', 'Green LED output demonstration'],
+  ['energy-blue.webp', 'Blue LED output demonstration'],
+  ['energy-red.webp', 'Red LED output demonstration']
+],
+
+metrics: [
+  ['3', 'LED Outputs'],
+  ['Arduino', 'Controller'],
+  ['4', 'Hardware Images']
+],
     description:
       'Microcontroller-based energy monitoring and appliance control system.',
     objective:
@@ -204,7 +296,7 @@ const projects = [
       'Control logic and prototype prepared',
       'Energy-saving performance requires measurement'
     ],
-    github: ''
+    github: 'https://github.com/ragupathysasikumar06-kdr/smart-energy-management-system'
   },
   {
     id: 6,
@@ -212,6 +304,18 @@ const projects = [
     category: 'VLSI',
     status: 'Simulation Verified',
     image: 'traffic-light.jpg',
+    screenshots: [
+  ['traffic-overview.webp', 'Vivado behavioral simulation overview'],
+  ['traffic-yellow.webp', 'Yellow signal active state'],
+  ['traffic-transition.webp', 'Green-to-yellow state transition'],
+  ['traffic-waveform.webp', 'Complete traffic signal waveform']
+],
+
+metrics: [
+  ['3', 'FSM States'],
+  ['3', 'Signal Outputs'],
+  ['4', 'Simulation Images']
+],
     description:
       'Digital traffic signal controller implemented using a finite state machine.',
     objective:
@@ -234,14 +338,23 @@ const projects = [
       'RTL design implemented',
       'Simulation waveforms validated'
     ],
-    github: ''
+    github: 'https://github.com/ragupathysasikumar06-kdr/traffic-light-controller-verilog'
   },
   {
     id: 7,
-    title: '2.45 GHz Microstrip Patch Antenna',
+    title: '2.45 GHz Microstrip Patch Antenna for Wi-Fi and IoT',
     category: 'Antenna',
     status: 'Simulation Project',
     image: 'patch-antenna.jpg',
+    screenshots: [
+  ['patch-geometry.webp', 'Microstrip patch antenna geometry in CST Studio Suite']
+],
+
+metrics: [
+  ['2.45 GHz', 'Target Frequency'],
+  ['CST', 'Simulation Tool'],
+  ['Patch', 'Antenna Type']
+],
     description:
       'Microstrip patch antenna designed for Wi-Fi and IoT communication applications.',
     objective:
@@ -267,10 +380,23 @@ const projects = [
   },
   {
     id: 8,
-    title: 'AI-Based Non-Invasive Anemia Detection',
+    title: 'AI-Based Anemia Detection and Health Recommendation System',
     category: 'AI / ML',
     status: 'Research Prototype',
     image: 'anemia.jpg',
+    screenshots: [
+  ['anemia-home.webp', 'Web application homepage'],
+  ['anemia-nail.webp', 'Nail-bed image analysis'],
+  ['anemia-eye.webp', 'Eye conjunctiva image analysis'],
+  ['anemia-prediction.webp', 'AI classification output'],
+  ['anemia-gradcam.webp', 'Grad-CAM visualization']
+],
+
+metrics: [
+  ['2', 'Image Types'],
+  ['2', 'Output Classes'],
+  ['Grad-CAM', 'Explainable AI']
+],
     description:
       'Image-based machine learning research prototype for anemia screening with explainable AI.',
     objective:
@@ -297,10 +423,21 @@ const projects = [
   },
   {
     id: 9,
-    title: 'IoT Smart Power Protection System',
+    title: 'IoT-Based Smart Power Protection System',
     category: 'Embedded',
     status: 'Hackathon Concept',
     image: 'power-protection.jpg',
+    screenshots: [
+  ['power-circuit.webp', 'ESP32 circuit design and component interfacing'],
+  ['power-code.webp', 'Embedded programming and OLED control'],
+  ['power-low-voltage.webp', 'Simulated low-voltage detection output']
+],
+
+metrics: [
+  ['ESP32', 'Controller'],
+  ['150 V', 'Simulated Low Voltage'],
+  ['3', 'Project Images']
+],
     description:
       'IoT-based smart power protection and remote appliance management system.',
     objective:
@@ -322,14 +459,25 @@ const projects = [
       'MSME hackathon proposal prepared',
       'System architecture and component plan developed'
     ],
-    github: ''
+    github: 'https://github.com/ragupathysasikumar06-kdr/smart-power-protection'
   },
   {
     id: 10,
-    title: 'Smart Bike Safety System',
+    title: 'Smart Two-Wheeler Safety and Blind-Spot Detection',
     category: 'Embedded',
     status: 'Design Concept',
     image: 'bike-safety.jpg',
+    screenshots: [
+  ['bike-circuit.webp', 'ESP32 circuit and sensor interfacing'],
+  ['bike-breadboard.webp', 'Breadboard-based circuit design'],
+  ['bike-simulation.webp', 'Wokwi simulation and speed monitoring output']
+],
+
+metrics: [
+  ['ESP32', 'Controller'],
+  ['2', 'LED Indicators'],
+  ['3', 'Simulation Images']
+],
     description:
       'Electronic safety assistance concept for motorcycle riders.',
     objective:
@@ -348,40 +496,88 @@ const projects = [
       'System concept prepared',
       'Real-world safety validation pending'
     ],
-    github: ''
+    github: 'https://github.com/ragupathysasikumar06-kdr/smart-bike-safety-system'
   },
   {
     id: 11,
-    title: 'Smart Power Saving System',
-    category: 'Embedded',
-    status: 'Project Concept',
-    image: 'power-saving.jpg',
-    description:
-      'Automated electrical appliance control for reducing unnecessary power usage.',
-    objective:
-      'Explore automatic power management in residential environments.',
-    technologies: [
-      'Arduino',
-      'Sensors',
-      'Relay',
-      'Embedded C'
-    ],
-    features: [
-      'Automatic appliance switching',
-      'Sensor-based control',
-      'Power-saving logic'
-    ],
-    results: [
-      'Control architecture proposed'
-    ],
-    github: ''
+title: 'AI-Driven FPGA PPA Prediction',
+category: 'VLSI',
+status: 'Ongoing',
+image: 'ppa-prediction.jpg',
+results: [
+  'LUT prediction: R² = 0.984 using Random Forest',
+  'Flip-flop prediction: R² = 0.926 using Random Forest',
+  'Power prediction: R² = 0.946 using Random Forest',
+  'Critical path delay: R² = 0.832 using Polynomial Ridge',
+  'ML predictions compared against Vivado results'
+],
+
+screenshots: [
+  ['ppa-prediction-results.webp', 'Actual Vivado vs ML predicted PPA metrics']
+],
+
+metrics: [
+  ['0.984', 'LUT R²'],
+  ['0.926', 'FF R²'],
+  ['0.946', 'Power R²'],
+  ['0.832', 'Delay R²']
+],
+
+description:
+  'Machine learning-based prediction of Power, Performance and Area (PPA) metrics for FPGA RTL designs.',
+
+objective:
+  'Develop an AI-assisted framework to predict FPGA design metrics and reduce design optimization time.',
+
+technologies: [
+  'Python',
+  'Machine Learning',
+  'Verilog HDL',
+  'Xilinx Vivado',
+  'Pandas',
+  'Scikit-learn'
+],
+
+features: [
+  'RTL design feature extraction',
+  'FPGA synthesis data collection',
+  'Machine learning-based PPA prediction',
+  'Power and timing analysis',
+  'FPGA resource utilization prediction',
+  'Design optimization support'
+],
+
+results: [
+  'Project development in progress',
+  'Model training and validation pending'
+],
+
+screenshots: [],
+
+metrics: [
+  ['P', 'Power'],
+  ['P', 'Performance'],
+  ['A', 'Area']
+],
+
+github: 'https://github.com/ragupathysasikumar06-kdr/AI-Driven-FPGA-PPA-Prediction'
   },
   {
     id: 12,
     title: 'Line Follower Robot',
     category: 'Embedded',
-    status: 'Mini Project',
+    status: 'Hardware Project',
     image: 'robot.jpg',
+    screenshots: [
+  ['robot-reference.webp', 'Line follower robot reference design'],
+  ['robot-wiring.webp', 'Arduino and L298N reference circuit - Make DIY']
+],
+
+metrics: [
+  ['2', 'IR Sensors'],
+  ['4', 'DC Motors'],
+  ['L298N', 'Motor Driver']
+],
     description:
       'Sensor-based robotic navigation using automatic line tracking.',
     objective:
@@ -405,10 +601,21 @@ const projects = [
   },
   {
     id: 13,
-    title: 'IoT Railway Crack Detection',
+    title: 'IoT-Based Railway Crack Detection System',
     category: 'Embedded',
-    status: 'Design Concept',
+    status: 'Hardware Prototype',
     image: 'railway.jpg',
+    screenshots: [
+  ['railway-prototype.webp', 'Railway track hardware prototype'],
+  ['railway-lcd.webp', 'Hardware setup with LCD status display'],
+  ['railway-block-diagram.webp', 'Proposed crack detection system architecture']
+],
+
+metrics: [
+  ['Arduino', 'Controller'],
+  ['GSM', 'Alert Module'],
+  ['3', 'Project Images']
+],
     description:
       'Sensor-based railway track inspection and fault reporting concept.',
     objective:
@@ -436,6 +643,18 @@ const projects = [
     category: 'Analytics',
     status: 'Dashboard Created',
     image: 'placement.jpg',
+    screenshots: [
+  ['placement-profile.webp', 'Student profile dashboard'],
+  ['placement-male.webp', 'Male student placement analysis'],
+  ['placement-female.webp', 'Female student placement analysis'],
+  ['placement-filters.webp', 'Department and company-wise recruitment analysis']
+],
+
+metrics: [
+  ['100', 'Total Students'],
+  ['59', 'Placed Students'],
+  ['59%', 'Placement Rate']
+],
     description:
       'Interactive dashboard for analyzing student placement performance.',
     objective:
@@ -455,7 +674,7 @@ const projects = [
     results: [
       'Interactive placement dashboard created'
     ],
-    github: ''
+    github: 'https://github.com/ragupathysasikumar06-kdr/power-bi-placement-analysis'
   },
   {
     id: 15,
@@ -463,6 +682,15 @@ const projects = [
     category: 'Analytics',
     status: 'Dashboard Created',
     image: 'amazon.jpg',
+    screenshots: [
+  ['amazon-prime.webp', 'Amazon Prime content analytics dashboard']
+],
+
+metrics: [
+  ['9,684', 'Total Titles'],
+  ['519', 'Genres'],
+  ['5,770', 'Directors']
+],
     description:
       'Streaming content analytics dashboard for exploring movies and television shows.',
     objective:
@@ -482,7 +710,7 @@ const projects = [
     results: [
       'Interactive content analytics dashboard created'
     ],
-    github: ''
+    github: 'https://github.com/ragupathysasikumar06-kdr/power-bi-amazon-prime'
   },
   {
     id: 16,
@@ -490,6 +718,16 @@ const projects = [
     category: 'Analytics',
     status: 'Dashboard Created',
     image: 'adventure.jpg',
+    screenshots: [
+  ['adventure-sales.webp', 'Regional sales and profit margin analysis'],
+  ['adventure-target.webp', 'Salesperson performance and target analysis']
+],
+
+metrics: [
+  ['6.10M', 'FY2018 Sales'],
+  ['6.20M', 'Sales Target'],
+  ['-103.83K', 'Variance']
+],
     description:
       'Business intelligence dashboard using the Adventure Works dataset.',
     objective:
@@ -509,7 +747,7 @@ const projects = [
     results: [
       'Business analytics dashboard created'
     ],
-    github: ''
+    github: 'https://github.com/ragupathysasikumar06-kdr/power-bi-adventure-works'
   },
   {
     id: 17,
@@ -517,6 +755,15 @@ const projects = [
     category: 'Analytics',
     status: 'Dashboard Created',
     image: 'ipl.jpg',
+    screenshots: [
+  ['ipl-dashboard.webp', 'IPL season-wise performance and points table']
+],
+
+metrics: [
+  ['73', '2011 Matches'],
+  ['639', '2011 Sixes'],
+  ['12', '2011 Venues']
+],
     description:
       'Interactive cricket analytics dashboard for exploring IPL season results.',
     objective:
@@ -535,7 +782,7 @@ const projects = [
     results: [
       'Interactive IPL dashboard created'
     ],
-    github: ''
+    github: 'https://github.com/ragupathysasikumar06-kdr/power-bi-ipl-analysis'
   },
   {
     id: 18,
@@ -543,6 +790,15 @@ const projects = [
     category: 'Analytics',
     status: 'Dashboard Created',
     image: 'hr.jpg',
+    screenshots: [
+  ['hr-dashboard.webp', 'Employee demographics and workforce analysis']
+],
+
+metrics: [
+  ['1K', 'Total Employees'],
+  ['485', 'Male Employees'],
+  ['515', 'Female Employees']
+],
     description:
       'Human resource analytics dashboard for exploring workforce information.',
     objective:
@@ -562,7 +818,7 @@ const projects = [
     results: [
       'HR analytics dashboard created'
     ],
-    github: ''
+    github: 'https://github.com/ragupathysasikumar06-kdr/power-bi-hr-analysis'
   }
 ]
 
@@ -710,6 +966,19 @@ function ProjectCard({ project, onOpen }) {
 
           </div>
 
+          {project.metrics && (
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12, margin: '12px 0' }}>
+              {project.metrics.map(([value, label]) => (
+                <div key={label} style={{ flex: '1 1 75px' }}>
+                  <strong style={{ color, display: 'block' }}>{value}</strong>
+                  <small>{label}</small>
+                </div>
+              ))}
+            </div>
+          )}
+          {project.screenshots?.length > 0 && (
+            <p style={{ fontSize: 13, color }}>{project.screenshots.length} Project Screenshots</p>
+          )}
           <div className="project-card-footer">
 
             <button
@@ -745,6 +1014,29 @@ function ProjectCard({ project, onOpen }) {
 
   )
 
+}
+
+function ProjectScreenshots({ project }) {
+  const [index, setIndex] = useState(0)
+  const screenshots = project.screenshots || []
+  if (!screenshots.length) return null
+  const [file, caption] = screenshots[index]
+  const move = delta => setIndex(i => (i + delta + screenshots.length) % screenshots.length)
+  return (
+    <div className="project-detail-block">
+      <h3><Layers size={21} /> Project Screenshots</h3>
+      <a href={asset(file)} target="_blank" rel="noopener noreferrer" aria-label={`Open full-size screenshot: ${caption}`}>
+        <img key={file} src={asset(file)} alt={caption} loading="lazy"
+          style={{ width: '100%', maxHeight: 420, objectFit: 'contain', background: '#080e1b', borderRadius: 12 }} />
+      </a>
+      <p aria-live="polite">{index + 1} / {screenshots.length} — {caption}</p>
+      <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, marginTop: 12 }}>
+        <button type="button" className="secondary-button" onClick={() => move(-1)}>Previous</button>
+        <button type="button" className="secondary-button" onClick={() => move(1)}>Next</button>
+        <a className="secondary-button" href={asset(file)} target="_blank" rel="noopener noreferrer">Full Size <ArrowUpRight size={16} /></a>
+      </div>
+    </div>
+  )
 }
 
 /* PROJECT DETAILS POPUP */
@@ -933,6 +1225,8 @@ function ProjectModal({ project, onClose }) {
             </ul>
 
           </div>
+
+          <ProjectScreenshots project={project} />
 
           <div className="project-modal-actions">
 
